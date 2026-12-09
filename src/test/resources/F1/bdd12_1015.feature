@@ -7,7 +7,7 @@ Feature: bdd123
 		When 22
 		Then 33
 
-	Scenario: bdd1
+	Scenario: bdd2.2
 		Given 22
 		When 44
 		Then 66
