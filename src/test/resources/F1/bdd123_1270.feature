@@ -1,6 +1,4 @@
 #Auto generated Octane revision tag
-@TID1270REV0.0.1
-#Auto generated Octane revision tag
 
 Feature: bdd123
 
