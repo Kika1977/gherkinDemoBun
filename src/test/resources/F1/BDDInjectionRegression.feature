@@ -1,6 +1,6 @@
 #Auto generated Octane revision tag
-@BSPID1024REV0.2.0
-Feature:FailedOrPassed 
+@BSPID1024REV0.3.0
+Feature:FailedOrPassed1 
 @TSCID1544
 	Scenario: Failed
 		Given 11
@@ -18,4 +18,3 @@ Feature:FailedOrPassed
 		Given 11
 		When 11
 		Then 11
-
