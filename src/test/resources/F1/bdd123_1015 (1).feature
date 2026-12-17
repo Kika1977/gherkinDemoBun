@@ -1,8 +1,8 @@
 #Auto generated Octane revision tag
-@BSPID1015REV0.2.0
+@BSPID1015REV0.3.0
 #Auto generated Octane revision tag
 
-Feature: bdd123
+Feature: bdd12345
 
 @TSCID1410
 	Scenario: bdd1
