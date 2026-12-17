@@ -26,7 +26,7 @@ Feature: bdd12345
 
 
 @TSCID1413
-		Scenario: SR1
+		Scenario: SR2222
 			Given 44
 			When 66
 			Then 88
