@@ -8,14 +8,14 @@ Feature: bdd123
 		Then 33
 
 	Scenario: bdd2.2
-		Given 22
+		Given 224
 		When 44
 		Then 66
         
 	Rule: R1
 
 		Scenario: SR1
-			Given 22
+			Given 225
 			When 44
 			Then 66
 
