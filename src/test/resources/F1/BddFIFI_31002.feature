@@ -1,6 +1,6 @@
 #Auto generated Octane revision tag
 # language: fi
-@BSPID31002REV0.5.0
+@BSPID31002REV0.6.0
 Ominaisuus: fibddrule
 	Rule: R111
 
@@ -32,3 +32,4 @@ Ominaisuus: fibddrule
 			| a      | 1      | 3      |
 			| b      | 2      | 4      |
             | d     | 2      | 5     |
+            | c     | 5      | 6     |
