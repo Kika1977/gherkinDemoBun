@@ -1,8 +1,10 @@
 #Auto generated Octane revision tag
+@BSPID30002REV0.2.0
+#Auto generated Octane revision tag
 
 Feature: Purchase Process
   As a customer
-  I want to purchase products from the retail site
+  I want to purchase products from the retail site12
   So that I can receive the items I need
 
   Background:
@@ -12,6 +14,7 @@ Feature: Purchase Process
 Rule: User can browse products and add them to the shopping cart
 
 
+@TSCID64004
   Scenario: Browse Products
     Given the user is on the home page
     When the user searches for "laptop"
@@ -20,6 +23,7 @@ Rule: User can browse products and add them to the shopping cart
     Then the product details page should be displayed
 
 
+@TSCID64005
   Scenario: Add Product to Cart
     Given the user is on the product details page of a "laptop"
     When the user clicks on "Add to Cart"
@@ -27,6 +31,7 @@ Rule: User can browse products and add them to the shopping cart
     And the cart should display "1 item(s)"
 
 
+@TSCID64006
   Scenario: View Cart
     Given the user has "1 item(s)" in the cart
     When the user navigates to the cart page
@@ -35,12 +40,14 @@ Rule: User can browse products and add them to the shopping cart
 Rule: User can complete a purchase
 
 
+@TSCID64007
   Scenario: Checkout
     Given the user is on the cart page with "1 item(s)"
     When the user clicks on "Proceed to Checkout"
     Then the checkout page should be displayed
 
 
+@TSCID64008
   Scenario: Enter Shipping Information
     Given the user is on the checkout page
     When the user enters valid shipping information
@@ -52,6 +59,7 @@ Rule: User can complete a purchase
     Then the payment information page should be displayed
 
 
+@TSCID64009
   Scenario: Enter Payment Information
     Given the user is on the payment information page
     When the user enters valid payment information
@@ -62,6 +70,7 @@ Rule: User can complete a purchase
     Then the order confirmation page should be displayed
 
 
+@TSCID64010
   Scenario: Confirm Order
     Given the user has placed an order
     Then the order confirmation page should display the order number
