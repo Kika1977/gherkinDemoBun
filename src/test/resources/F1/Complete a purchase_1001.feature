@@ -1,5 +1,5 @@
 #Auto generated Octane revision tag
-@BSPID1001REV0.1.0
+
 Feature: Purchase Process
   As a customer
   I want to purchase products from the retail site
@@ -11,7 +11,7 @@ Feature: Purchase Process
 
 Rule: User can browse products and add them to the shopping cart
 
-@TSCID1018
+
   Scenario: Browse Products
     Given the user is on the home page
     When the user searches for "laptop"
@@ -19,14 +19,14 @@ Rule: User can browse products and add them to the shopping cart
     And the user selects a "laptop" from the search results
     Then the product details page should be displayed
 
-@TSCID1019
+
   Scenario: Add Product to Cart
     Given the user is on the product details page of a "laptop"
     When the user clicks on "Add to Cart"
     Then the product should be added to the cart
     And the cart should display "1 item(s)"
 
-@TSCID1020
+
   Scenario: View Cart
     Given the user has "1 item(s)" in the cart
     When the user navigates to the cart page
@@ -34,13 +34,13 @@ Rule: User can browse products and add them to the shopping cart
 
 Rule: User can complete a purchase
 
-@TSCID1021
+
   Scenario: Checkout
     Given the user is on the cart page with "1 item(s)"
     When the user clicks on "Proceed to Checkout"
     Then the checkout page should be displayed
 
-@TSCID1022
+
   Scenario: Enter Shipping Information
     Given the user is on the checkout page
     When the user enters valid shipping information
@@ -51,7 +51,7 @@ Rule: User can complete a purchase
     And the user clicks on "Continue"
     Then the payment information page should be displayed
 
-@TSCID1023
+
   Scenario: Enter Payment Information
     Given the user is on the payment information page
     When the user enters valid payment information
@@ -61,7 +61,7 @@ Rule: User can complete a purchase
     And the user clicks on "Place Order"
     Then the order confirmation page should be displayed
 
-@TSCID1024
+
   Scenario: Confirm Order
     Given the user has placed an order
     Then the order confirmation page should display the order number
