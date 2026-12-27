@@ -4,7 +4,7 @@
 
 Feature: Purchase Process
   As a customer
-  I want to purchase products from the retail site12
+  I want to purchase products from the retail site1234
   So that I can receive the items I need
 
   Background:
