@@ -1,6 +1,6 @@
 #Auto generated Octane revision tag
 # language: fi
-@BSPID31002REV0.4.0
+@BSPID31002REV0.5.0
 Ominaisuus: fibddrule
 	Rule: R111
 
@@ -22,7 +22,7 @@ Ominaisuus: fibddrule
 		Kun 33
 		Niin 44
 @TSCID65003
-	Tapausaihio: 11
+	Tapausaihio: 12
 		Oletetaan <param1> 
 		Kun <param2> 
 		Niin <param3> 
