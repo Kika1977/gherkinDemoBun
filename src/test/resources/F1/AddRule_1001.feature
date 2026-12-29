@@ -10,7 +10,7 @@ Feature: Rules&Example
         @2
 
 
-	Example: E1-No rule
+	Example: E1-No ruleqq
 		Given 22
 		When 33
 		Then 44
